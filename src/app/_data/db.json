@@ -1,0 +1,29 @@
+{
+  "contacts": [
+    {
+      "name": "Rohit Dhiman",
+      "email": "rohit@gmail.com",
+      "id": "aJUlQZAvlJw"
+    },
+    {
+      "name": "Sachin Kumar SLuriya",
+      "email": "sluriyasachin@gmail.com",
+      "userId": "1",
+      "id": "HMtF8yPu2uM"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "anmol",
+      "email": "d1234@gmail.com",
+      "password": "123456"
+    },
+    {
+      "name": "sahil",
+      "email": "sahilarni@gmail.com",
+      "password": "12345678",
+      "id": "Fthv_pkogNQ"
+    }
+  ]
+}
